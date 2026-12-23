@@ -1,0 +1,25 @@
+persona_id,goal,barrier,task,success_metric
+PERSONA-0001,Find help,Long form,Review confirmation,Error count
+PERSONA-0002,Find help,Long form,Complete form,Completion rate
+PERSONA-0003,Understand options,Long form,Complete form,Time on task
+PERSONA-0004,Complete task,Long form,Complete form,Completion rate
+PERSONA-0005,Complete task,Long form,Review confirmation,Completion rate
+PERSONA-0006,Find help,Long form,Review confirmation,Error count
+PERSONA-0007,Understand options,Unclear labels,Review confirmation,Error count
+PERSONA-0008,Understand options,Low contrast,Complete form,Time on task
+PERSONA-0009,Find help,Unclear labels,Review confirmation,Completion rate
+PERSONA-0010,Understand options,Long form,Complete form,Completion rate
+PERSONA-0011,Understand options,Unclear labels,Review confirmation,Error count
+PERSONA-0012,Complete task,Long form,Complete form,Error count
+PERSONA-0013,Find help,Low contrast,Review confirmation,Completion rate
+PERSONA-0014,Understand options,Long form,Find service,Error count
+PERSONA-0015,Understand options,Unclear labels,Review confirmation,Time on task
+PERSONA-0016,Complete task,Long form,Complete form,Time on task
+PERSONA-0017,Complete task,Low contrast,Complete form,Completion rate
+PERSONA-0018,Understand options,Long form,Find service,Time on task
+PERSONA-0019,Complete task,Unclear labels,Review confirmation,Time on task
+PERSONA-0020,Understand options,Unclear labels,Complete form,Completion rate
+PERSONA-0021,Understand options,Unclear labels,Find service,Time on task
+PERSONA-0022,Understand options,Long form,Complete form,Error count
+PERSONA-0023,Find help,Long form,Complete form,Completion rate
+PERSONA-0024,Complete task,Unclear labels,Complete form,Completion rate

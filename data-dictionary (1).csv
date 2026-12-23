@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+persona_id,PERSONA-0001,Synthetic identifier; preserve as text
+goal,Find help,Goal; fictional practice value
+barrier,Long form,Barrier; fictional practice value
+task,Review confirmation,Task; fictional practice value
+success_metric,Error count,Success metric; fictional practice value

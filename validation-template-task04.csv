@@ -1,0 +1,4 @@
+test_id,case_type,input_summary,expected_result,observed_result,status,evidence
+T01,Normal,PERSONA-0001 | Complete Consent -> Inputs -> Confirmation baseline,"User completes the simulated onboarding flow with clear hierarchy, logical tab order, and readable contrast",PASS,PASS,Task 03 Flow 1 baseline + T01 normal walkthrough screenshot
+T02,Empty/Missing,"Blank required field (e.g., Barrier left empty on Inputs screen)",Inline error flags missing field without silently auto-filling or replacing values; focus returns to invalid field,PASS,PASS,Error_State frame (Required field left blank; not auto-filled) + WhatsApp Video 00:16-00:21
+T03,Constraint Violation,1234-BANK-CARD entered in Persona_id (violates text-only synthetic constraint),Submission blocked with explicit text-only error message and recovery path back to Inputs,PASS,PASS,Error_State frame (Must be text only; no real IDs or financial data)
